@@ -1,0 +1,4 @@
+en:
+  insert_video: "Insert Douyin video"
+  theme_metadata:
+    description: "Embed Douyin videos with the official player and optional short link resolution."

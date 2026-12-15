@@ -1,0 +1,32 @@
+enabled:
+  type: bool
+  default: true
+  description: "启用抖音视频嵌入和编辑器扩展"
+composer_button:
+  type: bool
+  default: true
+  description: "在编辑器的 ＋ 菜单中显示插入抖音视频"
+resolver_url:
+  type: string
+  default: ""
+  description: "可选。自建短链 Worker 完整地址，例如 https://douyin.example.com/resolve 。留空时只处理长链接。"
+max_embeds_per_post:
+  type: integer
+  min: 1
+  max: 10
+  default: 4
+  description: "每篇帖子最多尝试嵌入的视频数"
+desktop_width:
+  type: integer
+  min: 280
+  max: 960
+  default: 640
+  description: "桌面端播放器最大宽度（像素）。窄屏自动切换为竖屏。"
+desktop_portrait:
+  type: bool
+  default: false
+  description: "桌面也使用竖屏比例，建议同时将桌面宽度设为 324"
+autoplay:
+  type: bool
+  default: false
+  description: "请求自动播放。实际效果取决于浏览器和抖音播放器。"

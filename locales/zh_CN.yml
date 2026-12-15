@@ -1,0 +1,4 @@
+zh_CN:
+  insert_video: "插入抖音视频"
+  theme_metadata:
+    description: "在帖子内嵌入抖音官方播放器，可选启用短链接解析。"

@@ -1,0 +1,10 @@
+{
+  "name": "Douyin Embed · 抖音视频",
+  "component": true,
+  "theme_version": "1.0.0",
+  "authors": "Douyin Embed contributors",
+  "assets": {},
+  "modifiers": {
+    "svg_icons": ["video"]
+  }
+}
